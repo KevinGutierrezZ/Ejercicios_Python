@@ -1,0 +1,5 @@
+nombre = input ("Ingrese su nombre ")
+nombre_limpio = nombre.strip ()
+print (len(nombre_limpio))
+print (nombre_limpio.upper ())
+print (nombre_limpio.lower())
